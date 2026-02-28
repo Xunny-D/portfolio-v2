@@ -47,7 +47,7 @@ export default function DevKitIcons({
           {inViewProp && "My Dev Toolkit:"}
         </div>
         <div
-          className={`${inViewProp && "animate-transitionFromBottom ease-in-out animate-delay-1s"} opacity-0 mx-auto flex flex-col gap-[3vh] justify-center`}
+          className={`${inViewProp && "animate-transitionFromBottom ease-in-out"} opacity-0 mx-auto flex flex-col gap-[3vh] justify-center`}
         >
           <div className="flex justify-center gap-[1vw]">
             {inViewProp && (

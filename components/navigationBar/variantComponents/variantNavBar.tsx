@@ -6,7 +6,7 @@ export const VariantNavBar = extendVariants(Navbar, {
     design: {
       mobile: {
         base: ["ease-in-out"],
-        wrapper: ["flex", "justify-center", "gap-10", "mt-[2vh]"],
+        wrapper: ["flex", "flex-col", "justify-center", "gap-2", "mt-[2vh]"],
       },
       cyberPunk: {
         base: [
@@ -30,7 +30,7 @@ export const VariantNavBar = extendVariants(Navbar, {
           "ease-in-out",
           "rounded",
         ],
-        wrapper: ["flex", "gap-10", "h-fit", "mt-[2vh]"],
+        wrapper: ["flex", "flex-col", "gap-10", "h-fit", "mt-[2vh]"],
       },
     },
     rotated: {

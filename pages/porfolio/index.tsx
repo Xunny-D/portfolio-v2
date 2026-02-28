@@ -85,7 +85,7 @@ export default function DocsPage() {
           </div>
           <div
             ref={ref2}
-            className={`text-3xl sm:text-5xl text-[#f6f6f6] h-fit ${inView2 && "animate-typewriter"} animate-delay-2half ease-in-out overflow-hidden whitespace-nowrap ${!inView4 && "border-r-2 border-slate-300"} max-w-fit mx-auto`}
+            className={`text-3xl sm:text-5xl text-[#f6f6f6] h-fit ${inView2 && "animate-typewriter"} animate-delay-2s ease-in-out overflow-hidden whitespace-nowrap ${!inView4 && "border-r-2 border-slate-300"} max-w-fit mx-auto`}
           >
             {inView2 && "Check out my work below"}
           </div>

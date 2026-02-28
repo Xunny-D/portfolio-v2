@@ -76,10 +76,10 @@ export const Navbar = () => {
       </NavbarContent>
 
       <NavbarContent
-        className="hidden sm:flex basis-1/5 sm:basis-full"
+        className="flex basis-full absolute top-[65vh] sm:top-[8vh] sm:block"
         justify="center"
       >
-        <NavbarItem className={`hidden sm:flex ${iconMenuGap}`}>
+        <NavbarItem className={`flex ${iconMenuGap}`}>
           <Link isExternal href={siteConfig.links.linkedin} title="LinkedIn">
             <LinkedInIcon className="text-default-500 hover:text-default-900 w-[40px] h-[40px]" />
           </Link>
