@@ -1,3 +1,5 @@
+import { JSX } from "react";
+
 const servicesDescription: { [key: string]: JSX.Element } = {
   landingPageDescription: (
     <ul className="list-disc list-inside text-center text-ellipsis space-y-[5vh]">
