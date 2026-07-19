@@ -6,24 +6,25 @@ const useScrollNavReposition = (maxScroll: number = 300) => {
   >("cyberPunk");
 
   useEffect(() => {
-    const initialWindowWidth = window.innerWidth;
+    const isTouchDevice = window.matchMedia("(pointer: coarse)").matches;
 
-    if (initialWindowWidth < 640) {
+    const initialHeight = window.innerHeight;
+
+    if (isTouchDevice) {
       setNavVariant("mobile");
+
+      return;
     }
 
     const handleScroll = () => {
       const scrollY = window.scrollY;
-      const windowWidth = window.innerWidth;
+      const heightRatio = window.innerHeight / initialHeight;
+      const adjustedMaxScroll = maxScroll * heightRatio;
 
-      if (windowWidth >= 640) {
-        if (scrollY > maxScroll) {
-          setNavVariant("regular");
-        } else {
-          setNavVariant("cyberPunk");
-        }
+      if (scrollY > adjustedMaxScroll) {
+        setNavVariant("regular");
       } else {
-        setNavVariant("mobile");
+        setNavVariant("cyberPunk");
       }
     };
 

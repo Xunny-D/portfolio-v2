@@ -71,23 +71,33 @@ export default function DocsPage() {
   return (
     <DefaultLayout>
       <Fragment key={pageKeys.portfolioPage}>
-        <section
-          className={`flex flex-col gap-[8vh] justify-center w-fit mx-auto mt-[39vh]`}
-        >
-          <div
-            ref={ref1}
-            className={`text-3xl sm:text-5xl text-[#f6f6f6] h-fit ${inView1 && "animate-typewriter"} ease-in-out overflow-hidden whitespace-nowrap border-r-2 border-slate-300 max-w-fit mx-auto`}
-            onAnimationEnd={(e) =>
-              e.currentTarget.classList.remove("border-r-2", "border-slate-300")
-            }
-          >
-            {inView1 && "...and ready for business"}
+        <section className="min-h-screen flex flex-col gap-6 lg:gap-[6vh] 2xl:gap-[7vh] items-center pt-[3vh] mx-auto">
+          <img
+            alt=""
+            className="max-w-[min(95vw,1200px)] max-h-[60vh] w-auto h-auto"
+            src="/resources/pictures/open.PNG"
+          />
+          <div className="w-fit">
+            <div
+              ref={ref1}
+              className={`text-[clamp(1.25rem,2.5vw,3rem)] leading-tight text-[#f6f6f6] h-fit ${inView1 && "animate-typewriter"} ease-in-out overflow-hidden whitespace-nowrap border-r-2 border-slate-300`}
+              onAnimationEnd={(e) =>
+                e.currentTarget.classList.remove(
+                  "border-r-2",
+                  "border-slate-300",
+                )
+              }
+            >
+              {inView1 && "...and ready for business"}
+            </div>
           </div>
-          <div
-            ref={ref2}
-            className={`text-3xl sm:text-5xl text-[#f6f6f6] h-fit ${inView2 && "animate-typewriter"} animate-delay-2s ease-in-out overflow-hidden whitespace-nowrap ${!inView4 && "border-r-2 border-slate-300"} max-w-fit mx-auto`}
-          >
-            {inView2 && "Check out my work below"}
+          <div className="w-fit">
+            <div
+              ref={ref2}
+              className={`text-[clamp(1.25rem,2.5vw,3rem)] leading-tight text-[#f6f6f6] h-fit ${inView2 && "animate-typewriter"} animate-delay-2s ease-in-out overflow-hidden whitespace-nowrap ${!inView4 && "border-r-2 border-slate-300"}`}
+            >
+              {inView2 && "Check out my work below"}
+            </div>
           </div>
           <ArrowDownIcon
             ref={ref3}

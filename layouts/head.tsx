@@ -19,7 +19,7 @@ export const Head = () => {
       <meta content={siteConfig.keywords} name="keywords" />
       <meta
         key="viewport"
-        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"
+        content="width=device-width, initial-scale=1.0"
         name="viewport"
       />
       <link href={siteConfig.url} rel="canonical" />

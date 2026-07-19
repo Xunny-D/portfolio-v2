@@ -23,7 +23,7 @@ export default function ContactModal({
       <ModalContent>
         <ModalHeader>
           <div className="animate-typewriter ease-in-out overflow-hidden whitespace-nowrap border-r-2 border-slate-300 inline-block max-h-fit max-w-fit">
-            Contact Me ;)
+            Lets get in touch!
           </div>
         </ModalHeader>
         <ModalBody>

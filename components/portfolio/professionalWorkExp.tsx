@@ -5,6 +5,7 @@ import avanadePic from "@/public/resources/pictures/Avanade.png";
 import tealLogo from "@/public/resources/pictures/tealLogo.png";
 import PnnlLogo from "@/public/resources/pictures/PnnlLogo.png";
 import aspenLogo from "@/public/resources/pictures/aspenLogo.png";
+import unitedLogo from "@/public/resources/pictures/unitedLogo.png";
 
 interface ProfessionalWorkExpProps {
   refPropOne: React.Ref<HTMLDivElement>;
@@ -13,6 +14,17 @@ interface ProfessionalWorkExpProps {
   inViewPropOne: boolean;
   inViewPropTwo: boolean;
 }
+
+const cardClass =
+  "bg-black h-[18em] md:h-[16em] flex flex-col border-small border-default-200 hover:shadow-lg hover:shadow-default-500 hover:transition-shadow transition-all ease-in-out will-change-transform";
+
+const imgWrapClass =
+  "shrink-0 h-[11em] w-full bg-black overflow-hidden flex items-center justify-center";
+
+const imgClass = "object-scale-down h-full w-full z-0";
+
+const footerClass =
+  "bg-black flex-1 flex flex-col justify-center items-center text-center";
 
 export default function ProfessionalWorkExp({
   refPropOne,
@@ -32,58 +44,79 @@ export default function ProfessionalWorkExp({
         </div>
         <div
           ref={refPropTwo}
-          className={` ${inViewPropTwo && "animate-transitionFromBottom ease-in-out"}} opacity-0 mx-auto grid grid-cols-2 gap-[4vw] w-fit px-[6vw] py-[6vh] sm:w-[40em] sm:p-[4em]`}
+          className={` ${inViewPropTwo && "animate-transitionFromBottom ease-in-out"}} opacity-0 mx-auto grid grid-cols-2 gap-[4vw] w-full px-[6vw] py-[6vh] sm:w-[40em] sm:p-[4em]`}
         >
           <>
-            <Card className="bg-black max-h-fit border-small border-default-200 hover:shadow-lg hover:shadow-default-500 hover:transition-shadow transition-all ease-in-out will-change-transform">
-              <Image
-                removeWrapper
-                alt="Card background"
-                className="object-scale-down scale-105 z-0 w-full h-full rounded-none"
-                src={avanadePic.src}
-              />
-              <CardFooter className="bg-black pb-[1vh] flex flex-col justify-center items-center py-[3vh] text-center">
+            <Card className={cardClass}>
+              <div className={imgWrapClass}>
+                <Image
+                  removeWrapper
+                  alt="Card background"
+                  className={`${imgClass} scale-105`}
+                  src={avanadePic.src}
+                />
+              </div>
+              <CardFooter className={footerClass}>
                 <h4 className="font-bold text-medium">
                   Senior Software Analyst
                 </h4>
               </CardFooter>
             </Card>
-            <Card className="bg-black max-h-fit border-small border-default-200 hover:shadow-lg hover:shadow-default-500 hover:transition-shadow transition-all ease-in-out will-change-transform">
-              <Image
-                removeWrapper
-                alt="Card background"
-                className="object-scale-down scale-75 bg-black w-full h-full z-0 rounded-none"
-                src={tealLogo.src}
-              />
-              <CardFooter className="bg-black pb-[1vh] flex flex-col justify-center items-center py-[3vh] text-center">
+            <Card className={cardClass}>
+              <div className={imgWrapClass}>
+                <Image
+                  removeWrapper
+                  alt="Card background"
+                  className={`${imgClass} scale-75`}
+                  src={tealLogo.src}
+                />
+              </div>
+              <CardFooter className={footerClass}>
                 <h4 className="font-bold text-medium">
                   Embedded Software Engineer
                 </h4>
               </CardFooter>
             </Card>
-            <Card className="bg-black border-small border-default-200 hover:shadow-lg hover:shadow-default-500 hover:transition-shadow transition-all ease-in-out will-change-transform">
-              <Image
-                removeWrapper
-                alt="Card background"
-                classNames={{
-                  img: "object-scale-down scale-75 bg-black w-full h-full p-x-[4vw] z-0 rounded-none",
-                  wrapper: "bg-black",
-                }}
-                src={aspenLogo.src}
-              />
-              <CardFooter className=" bg-black pb-[1vh] flex flex-col justify-center items-center py-[3vh] text-center">
+            <Card className={cardClass}>
+              <div className={imgWrapClass}>
+                <Image
+                  removeWrapper
+                  alt="Card background"
+                  className={`${imgClass} scale-75`}
+                  src={aspenLogo.src}
+                />
+              </div>
+              <CardFooter className={footerClass}>
                 <h4 className="font-bold text-medium">Software Engineer</h4>
               </CardFooter>
             </Card>
-            <Card className="bg-black max-h-fit border-small border-default-200 hover:shadow-lg hover:shadow-default-500 hover:transition-shadow transition-all ease-in-out will-change-transform">
-              <Image
-                removeWrapper
-                alt="Card background"
-                className="object-scale-down scale-105 z-0 w-full h-full rounded-none"
-                src={PnnlLogo.src}
-              />
-              <CardFooter className="bg-black pb-[1vh] flex flex-col justify-center items-center py-[3vh] text-center">
+            <Card className={cardClass}>
+              <div className={imgWrapClass}>
+                <Image
+                  removeWrapper
+                  alt="Card background"
+                  className={`${imgClass} scale-105`}
+                  src={PnnlLogo.src}
+                />
+              </div>
+              <CardFooter className={footerClass}>
                 <h4 className="font-bold text-medium">Software Engineer II</h4>
+              </CardFooter>
+            </Card>
+            <Card
+              className={`${cardClass} col-span-2 w-[calc(50%-2vw)] mx-auto`}
+            >
+              <div className="shrink-0 h-[12em] w-full bg-black overflow-hidden flex items-center justify-center">
+                <Image
+                  removeWrapper
+                  alt="Card background"
+                  className="object-contain h-full w-full z-0 scale-[1.3]"
+                  src={unitedLogo.src}
+                />
+              </div>
+              <CardFooter className={footerClass}>
+                <h4 className="font-bold text-medium">Full Stack Engineer</h4>
+                <h4 className="font-bold text-medium">(Current Role)</h4>
               </CardFooter>
             </Card>
           </>

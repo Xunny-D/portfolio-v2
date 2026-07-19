@@ -31,10 +31,10 @@ export default function MyProfessionalJourney({
           <div
             className={` ${inViewPropOne && "animate-transitionFromBottom ease-in-out"}} opacity-0 mx-auto sm:ml-[5%] grid sm:grid-cols-5 gap-[20vh] sm:gap-[10vw] xl:gap-[6vw] h-fit`}
           >
-            <Card className="bg-black h-full sm:col-span-2 w-fit overflow-visible mx-auto px-[5vw]">
+            <Card className="bg-black h-full sm:col-span-2 mx-auto px-[5vw] xl:px-0">
               <CardHeader className="flex flex-col justify-center gap-[10vh]">
                 <h1
-                  className={`${title()} ${inViewPropOne && "animate-typewriter"} ease-in-out overflow-hidden whitespace-nowrap ${"border-r-2 border-slate-300"} max-w-fit mx-auto`}
+                  className={`${title()} ${inViewPropOne && "animate-typewriter"} ease-in-out overflow-hidden whitespace-nowrap ${"border-r-2 border-slate-300"} max-w-fit`}
                   onAnimationEnd={(e) =>
                     e.currentTarget.classList.remove(
                       "border-r-2",

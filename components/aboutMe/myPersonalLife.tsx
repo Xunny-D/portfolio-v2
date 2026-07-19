@@ -1,4 +1,5 @@
-import { Card, CardHeader, CardFooter, Image } from "@heroui/react";
+import { Card, CardHeader, CardFooter } from "@heroui/react";
+import NextImage from "next/image";
 
 import { title } from "@/components/primitives";
 import greenery from "@/public/resources/pictures/greenery.jpg";
@@ -9,6 +10,8 @@ import patteSo from "@/public/resources/pictures/patteSo.jpg";
 import catCry from "@/public/resources/pictures/catCry.jpg";
 import catHello from "@/public/resources/pictures/catHello.jpg";
 import gfCat from "@/public/resources/pictures/gfCat.jpg";
+
+const imageSizes = "(min-width: 1024px) 25vw, 80vw";
 
 interface MyPersonalLifeProps {
   refPropOne: React.Ref<HTMLDivElement>;
@@ -44,12 +47,12 @@ export default function MyPersonalLife({
                   Software Engineer in the wild
                 </p>
               </CardHeader>
-              <Image
-                removeWrapper
-                alt="Card background"
+              <NextImage
+                alt="Software Engineer in the wild"
                 className="object-cover w-full h-full"
-                loading="lazy"
-                src={greenery.src}
+                placeholder="blur"
+                sizes={imageSizes}
+                src={greenery}
               />
             </Card>
             {/* Creme Brulee */}
@@ -57,12 +60,12 @@ export default function MyPersonalLife({
               <CardHeader className="bg-white/80 top-0 border-t-1 border-zinc-100/50 z-30 absolute flex justify-center">
                 <p className="text-black text-sm">Me serving guests</p>
               </CardHeader>
-              <Image
-                removeWrapper
-                alt="Card background"
+              <NextImage
+                alt="Me serving guests"
                 className="object-scale-down w-full h-full"
-                loading="eager"
-                src={baking.src}
+                placeholder="blur"
+                sizes={imageSizes}
+                src={baking}
               />
             </Card>
             {/* Pate So */}
@@ -70,12 +73,12 @@ export default function MyPersonalLife({
               <CardHeader className="bg-white/80 top-0 border-t-1 border-zinc-100/50 z-30 absolute flex justify-center">
                 <p className="text-black text-sm">Vietnamese Bánh Patê Sô</p>
               </CardHeader>
-              <Image
-                removeWrapper
-                alt="Card background"
+              <NextImage
+                alt="Vietnamese Bánh Patê Sô"
                 className="object-cover w-full h-full"
-                loading="eager"
-                src={patteSo.src}
+                placeholder="blur"
+                sizes={imageSizes}
+                src={patteSo}
               />
             </Card>
             {/* Longboard */}
@@ -83,22 +86,22 @@ export default function MyPersonalLife({
               <CardHeader className="bg-white/80 top-0 border-t-1 border-zinc-100/50 z-30 absolute flex justify-center">
                 <p className="text-black text-sm">My skater boy dreams</p>
               </CardHeader>
-              <Image
-                removeWrapper
-                alt="Card background"
+              <NextImage
+                alt="My skater boy dreams"
                 className="object-cover w-full h-full"
-                loading="eager"
-                src={longBoardingPersonal.src}
+                placeholder="blur"
+                sizes={imageSizes}
+                src={longBoardingPersonal}
               />
             </Card>
             {/* Me and Gf */}
             <Card className="bg-black row-span-1 lg:col-span-2">
-              <Image
-                removeWrapper
-                alt="Card background"
+              <NextImage
+                alt="My bestfriend and gf :)"
                 className="object-cover w-full h-full"
-                loading="eager"
-                src={meAndGf.src}
+                placeholder="blur"
+                sizes={imageSizes}
+                src={meAndGf}
               />
               <CardFooter className="bg-white/80 bottom-0 border-t-1 border-zinc-100/50 z-30 absolute flex justify-center">
                 <p className="text-black text-sm">My bestfriend and gf :)</p>
@@ -106,12 +109,12 @@ export default function MyPersonalLife({
             </Card>
             {/* Gf and cat */}
             <Card className="bg-black row-span-1 lg:col-span-2">
-              <Image
-                removeWrapper
-                alt="Card background"
+              <NextImage
+                alt="My girlfriend and our cat"
                 className="object-cover w-full h-full"
-                loading="eager"
-                src={gfCat.src}
+                placeholder="blur"
+                sizes={imageSizes}
+                src={gfCat}
               />
               <CardFooter className="bg-white/80 bottom-0 border-t-1 border-zinc-100/50 z-30 absolute flex justify-center">
                 <p className="text-black text-sm">My girlfriend and our cat</p>
@@ -119,12 +122,12 @@ export default function MyPersonalLife({
             </Card>
             {/* Cat hello */}
             <Card className="bg-black row-span-1 lg:col-span-2">
-              <Image
-                removeWrapper
-                alt="Card background"
+              <NextImage
+                alt="Our adorable cat, Newton"
                 className="object-cover w-full h-full"
-                loading="eager"
-                src={catHello.src}
+                placeholder="blur"
+                sizes={imageSizes}
+                src={catHello}
               />
               <CardFooter className="bg-white/80 bottom-0 border-t-1 border-zinc-100/50 z-30 absolute flex justify-center">
                 <p className="text-black text-sm">Our adorale cat, Newton</p>
@@ -132,12 +135,12 @@ export default function MyPersonalLife({
             </Card>
             {/* Cat cry */}
             <Card className="bg-black row-span-1 lg:col-span-2">
-              <Image
-                removeWrapper
-                alt="Card background"
+              <NextImage
+                alt="Apparently cats can cry from onions"
                 className="object-cover w-full h-full"
-                loading="eager"
-                src={catCry.src}
+                placeholder="blur"
+                sizes={imageSizes}
+                src={catCry}
               />
               <CardFooter className="bg-white/80 bottom-0 border-t-1 border-zinc-100/50 z-30 absolute flex justify-center">
                 <p className="text-black text-sm">

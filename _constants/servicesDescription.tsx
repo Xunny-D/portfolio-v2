@@ -1,6 +1,6 @@
 const servicesDescription: { [key: string]: JSX.Element } = {
   landingPageDescription: (
-    <ul className="list-disc list-outside flex flex-col text-left text-wrap space-y-[1.5vh] px-[0.5vw]">
+    <ul className="list-disc list-inside text-center text-ellipsis space-y-[5vh]">
       <li>
         Peronsonally procured UI/UX, tech stack, and features as per your needs.
       </li>
@@ -9,7 +9,11 @@ const servicesDescription: { [key: string]: JSX.Element } = {
     </ul>
   ),
   customSoftwareHardwareDescription: (
-    <ul className="list-disc list-outside flex flex-col text-left text-wrap space-y-[1.5vh] px-[0.5vw]">
+    <ul className="list-disc list-inside text-center text-ellipsis space-y-[5vh]">
+      <li>
+        Delivered solution will be tailored, scalable, and future-proof aligning
+        to your unique requirements and long-term success.
+      </li>
       <li>
         I will closely collaborate with you to understand your business needs,
         goals, and target audience.
@@ -17,10 +21,6 @@ const servicesDescription: { [key: string]: JSX.Element } = {
       <li>
         Up to date with the latest industry trends and technologies unless
         otherwise specified.
-      </li>
-      <li>
-        Delivered solution will be tailored, scalable, and future-proof aligning
-        to your unique requirements and long-term success.
       </li>
     </ul>
   ),
